@@ -1,0 +1,31 @@
+{
+  "quake_id": "nc75483501",
+  "ingested_at": "20261224T113758Z",
+  "response": {
+    "latitude": 37.778202,
+    "longitude": -121.95794,
+    "generationtime_ms": 0.2048015594482422,
+    "utc_offset_seconds": 0,
+    "timezone": "GMT",
+    "timezone_abbreviation": "GMT",
+    "elevation": 203.0,
+    "current_units": {
+      "time": "iso8601",
+      "interval": "seconds",
+      "temperature_2m": "\u00b0C",
+      "relative_humidity_2m": "%",
+      "precipitation": "mm",
+      "wind_speed_10m": "km/h",
+      "weather_code": "wmo code"
+    },
+    "current": {
+      "time": "2026-12-24T11:30",
+      "interval": 900,
+      "temperature_2m": 3.3,
+      "relative_humidity_2m": 69,
+      "precipitation": 0.0,
+      "wind_speed_10m": 1.8,
+      "weather_code": 3
+    }
+  }
+}

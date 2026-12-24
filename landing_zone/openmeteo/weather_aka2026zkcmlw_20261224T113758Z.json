@@ -1,0 +1,31 @@
+{
+  "quake_id": "aka2026zkcmlw",
+  "ingested_at": "20261224T113758Z",
+  "response": {
+    "latitude": 58.17223,
+    "longitude": -154.79211,
+    "generationtime_ms": 0.1876354217529297,
+    "utc_offset_seconds": 0,
+    "timezone": "GMT",
+    "timezone_abbreviation": "GMT",
+    "elevation": 888.0,
+    "current_units": {
+      "time": "iso8601",
+      "interval": "seconds",
+      "temperature_2m": "\u00b0C",
+      "relative_humidity_2m": "%",
+      "precipitation": "mm",
+      "wind_speed_10m": "km/h",
+      "weather_code": "wmo code"
+    },
+    "current": {
+      "time": "2026-12-24T11:30",
+      "interval": 900,
+      "temperature_2m": -9.4,
+      "relative_humidity_2m": 85,
+      "precipitation": 0.03,
+      "wind_speed_10m": 7.4,
+      "weather_code": 71
+    }
+  }
+}
