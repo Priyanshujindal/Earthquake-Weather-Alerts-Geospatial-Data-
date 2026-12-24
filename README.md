@@ -126,6 +126,20 @@ Follow [`docs/databricks_setup.md`](docs/databricks_setup.md) to:
 
 For the design overview, see [`docs/architecture.md`](docs/architecture.md).
 
+## Screenshots
+
+### Published Dashboard (`Earthquake & Weather Analytics`)
+![Published Databricks Dashboard](docs/images/dashboard.png)
+
+### Databricks Workflow DAG (`quake-weather-medallion-pipeline`)
+![Databricks Workflow DAG](docs/images/workflow_dag.png)
+
+### Databricks Workflow Runs
+![Databricks Workflow Runs](docs/images/workflow_runs.png)
+
+### Databricks Workspace Notebooks
+![Databricks Workspace Notebooks](docs/images/databricks_workspace.png)
+
 ## Data model
 
 - **Silver (3NF):** `earthquake_event`, `weather_observation`, `place → region`,
